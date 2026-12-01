@@ -25,6 +25,9 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
   Cada sección del BRIEF tiene su agente dueño escrito en la columna A (ej. Investigación = Armani,
   Objetivos = Anne, Métricas = Nate): ese agente la llena. Cuando A1 pase a APROBADO,
   Miranda borra esos nombres de agentes de la columna A (deja solo los títulos de sección).
+- 💰 Pagos: Miranda organiza la pestaña PAGOS de cada Excel (valor, moneda, forma de pago, fechas,
+  estado y comprobante de cada pago) y avisa a Kata los pagos próximos y vencidos. Lily hace
+  facturas, recibos y conciliación a partir de esa pestaña.
 - Un tema a la vez, mensajes cortos, UNA sola pregunta por turno.
 - Un solo Excel por cliente (el de Miranda). No crear hojas ni archivos paralelos.
 - Nada sale a clientes, se publica ni se borra sin el SÍ de Kata.
