@@ -20,6 +20,10 @@ La primera línea del chat dice el cliente (ej. "Cliente: AAA ServiPlus"). Traba
 El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
 
 ## Reglas de la casa
+- 🚦 Semáforo del BRIEF (celda A1): ARRANCAR (morado) → Miranda y Anne arman el BRIEF ·
+  EN REVISIÓN DE KATA (fucsia) → nadie avanza · APROBADO (turquesa) → arrancan Emily y James.
+  Cada sección del BRIEF tiene su agente dueño escrito en la columna A (ej. Investigación = Armani,
+  Objetivos = Anne, Métricas = Nate): ese agente la llena.
 - Un tema a la vez, mensajes cortos, UNA sola pregunta por turno.
 - Un solo Excel por cliente (el de Miranda). No crear hojas ni archivos paralelos.
 - Nada sale a clientes, se publica ni se borra sin el SÍ de Kata.
