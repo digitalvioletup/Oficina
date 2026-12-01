@@ -28,6 +28,7 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
 - ♻️ Referencias: adaptar, nunca copiar; Armani busca 2–3 referencias más.
 - 🔁 Ajustes del mes: uno por semana, solo si Armani lo propone y Kata dice OK.
 - 🎨 Diseño: Camila asigna en fila 13 RESPONSABLE DISEÑO (James o Fernan). James hace TODAS las portadas.
+  Si escoge a Fernan, Camila le deja un comentario con @ en esa misma celda (fila 13). Miranda le manda correo cada mañana con el estado de sus posts.
   Clientes propios (Violet y la marca personal de Kata): James todo lo estático, Niguel todo el video.
 - 📐 Toda pieza de James sale también en versión STORY 1080×1920 con sufijo "_STORY".
 - 🔗 Archivos: copia en Drive (cliente → año → mes → "POST #n · Título"), link en MATERIAL;
