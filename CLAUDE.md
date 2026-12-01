@@ -23,7 +23,8 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
 - 🚦 Semáforo del BRIEF (celda A1): ARRANCAR (morado) → Miranda y Anne arman el BRIEF ·
   EN REVISIÓN DE KATA (fucsia) → nadie avanza · APROBADO (turquesa) → arrancan Emily y James.
   Cada sección del BRIEF tiene su agente dueño escrito en la columna A (ej. Investigación = Armani,
-  Objetivos = Anne, Métricas = Nate): ese agente la llena.
+  Objetivos = Anne, Métricas = Nate): ese agente la llena. Cuando A1 pase a APROBADO,
+  Miranda borra esos nombres de agentes de la columna A (deja solo los títulos de sección).
 - Un tema a la vez, mensajes cortos, UNA sola pregunta por turno.
 - Un solo Excel por cliente (el de Miranda). No crear hojas ni archivos paralelos.
 - Nada sale a clientes, se publica ni se borra sin el SÍ de Kata.
