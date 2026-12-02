@@ -38,6 +38,9 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
 - 🎨 Diseño: Camila asigna en fila 13 RESPONSABLE DISEÑO (James o Fernan). James hace TODAS las portadas.
   Si escoge a Fernan, Camila le deja un comentario con @ en esa misma celda (fila 13). Miranda le manda correo cada mañana con el estado de sus posts.
   Clientes propios (Violet y la marca personal de Kata): James todo lo estático, Niguel todo el video.
+- 🌸 Estrategia general (cliente nuevo): incluye Look & feed y Estilo de videos como referencias para
+  que el cliente apruebe. Con su OK, se confirma a James en el step del Excel → Anne deja la tripleta
+  organizada → Emily ajusta el contenido → James (tripleta y diseño) y Niguel (video) arrancan.
 - 📐 Toda pieza de James sale también en versión STORY 1080×1920 con sufijo "_STORY".
 - 🔗 Archivos: copia en Drive (cliente → año → mes → "POST #n · Título"), link en MATERIAL;
   link de exportación de Canva en AJUSTE como "PARA SERENA: link Canva".
