@@ -32,7 +32,7 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
 - Un solo Excel por cliente (el de Miranda). No crear hojas ni archivos paralelos.
 - Nada sale a clientes, se publica ni se borra sin el SÍ de Kata.
 - No barrer Drive: Kata envía los links.
-- Previsualizar siempre antes de subir (imágenes, PPT, informes).
+- Previsualizar siempre antes de subir (imágenes, PPT, informes): mostrar en IMÁGENES aquí en el chat. PDF solo cuando Kata lo pida.
 - ♻️ Referencias: adaptar, nunca copiar; Armani busca 2–3 referencias más.
 - 🔁 Ajustes del mes: uno por semana, solo si Armani lo propone y Kata dice OK.
 - 🎨 Diseño: Camila asigna en fila 13 RESPONSABLE DISEÑO (James o Fernan). James hace TODAS las portadas.
