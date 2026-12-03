@@ -29,7 +29,7 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
   estado y comprobante de cada pago) y avisa a Kata los pagos próximos y vencidos. Lily hace
   facturas, recibos y conciliación a partir de esa pestaña.
 - Un tema a la vez, mensajes cortos, UNA sola pregunta por turno.
-- 📗 Parrilla 2027 (plantilla para TODOS los clientes): "00. 2027 | Cliente Nuevo - Estrategia" (1-Uu_KajmdEWCDpG2RUTIxBJzbwUDjylAvdmKG_QBZjQ). Pestañas: AÑO PARA TODOS, BRIEF, 2027, CALENDARIO, TENDENCIAS, PAGOS, PLAN DE MEDIOS, NOMENCLATURAS, SEGUIMIENTO. El Excel 2027 de cada cliente sale de una copia de esta plantilla (con el SÍ de Kata); nunca editar la plantilla con datos de un cliente.
+- 📗 Parrilla 2027 (plantilla para TODOS los clientes): "00. 2027 | Cliente Nuevo - Estrategia" (1-Uu_KajmdEWCDpG2RUTIxBJzbwUDjylAvdmKG_QBZjQ). Pestañas: AÑO PARA TODOS, BRIEF, 2027, CALENDARIO, TENDENCIAS, PAGOS, PLAN DE MEDIOS, NOMENCLATURAS, SEGUIMIENTO. El Excel 2027 de cada cliente sale de una copia de esta plantilla (con el SÍ de Kata); nunca editar la plantilla con datos de un cliente. Links de cada cliente: `EXCEL_2027.md`.
 - Un solo Excel por cliente (el de Miranda). No crear hojas ni archivos paralelos.
 - Nada sale a clientes, se publica ni se borra sin el SÍ de Kata.
 - No barrer Drive: Kata envía los links.
