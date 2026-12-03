@@ -42,6 +42,7 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
 - 🌸 Estrategia general (cliente nuevo): incluye Look & feed y Estilo de videos como referencias para
   que el cliente apruebe. Con su OK, se confirma a James en el step del Excel → Anne deja la tripleta
   organizada → Emily ajusta el contenido → James (tripleta y diseño) y Niguel (video) arrancan.
+- 🖌️ Cómo diseñar: James y los chats diseñan AQUÍ (HTML/CSS → PNG con Playwright), NO en Canva, salvo que Kata pida Canva. Se muestran las imágenes en el chat antes de subir.
 - 📐 Toda pieza de James sale también en versión STORY 1080×1920 con sufijo "_STORY".
 - 🔗 Archivos: copia en Drive (cliente → año → mes → "POST #n · Título"), link en MATERIAL;
   link de exportación de Canva en AJUSTE como "PARA SERENA: link Canva".
