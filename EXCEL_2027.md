@@ -10,5 +10,7 @@
 | La Fórmula | https://docs.google.com/spreadsheets/d/1WXax_qtwKc3sSANh05T9jiD0zgWChpGOBWQiAvxXlW8 | https://drive.google.com/drive/folders/1bhOnIZlSiLB_s9vDvp4SpVy5_Fbjbtwd |
 | Pastas Mi Llano | https://docs.google.com/spreadsheets/d/1hLOChK954FSOk7wpMih0ptMT9GuM2n_yW7liofgb888 | https://drive.google.com/drive/folders/1yUWs5A_ZCSPIeOuM5nXqmEGP_cKowQkx |
 | Fundación Lusanar | https://docs.google.com/spreadsheets/d/1TFIqEy-t0fCqLfLQdGHrdUtXYHz-3HPZvFM0v-rHdkk | https://drive.google.com/drive/folders/1FgQq1UMUJm1QNsYiREUpGy90vqqxG2bR |
+| Violet Up (cliente propio) | https://docs.google.com/spreadsheets/d/1QaVkr0kChBpCdiHhmCLayyKABlKMCA8G0P8xxjLMydw | https://drive.google.com/drive/folders/1BHkb8dVqG20HwYsiEY4jedS7OQlrF9bi |
+| Kata · Marca personal (cliente propio) | https://docs.google.com/spreadsheets/d/1aihleRiOtFFj8CaLtYnEwbdIlvSlljAbreBEQGC57Rw | https://drive.google.com/drive/folders/1KpyTrQQh3bL983u9OYzIEz2JjdFMgw4L |
 
 Desde enero 2027 este es el ÚNICO Excel de cada cliente. Los Excel viejos quedan solo como consulta.
