@@ -47,6 +47,7 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
 - 🔗 Archivos: copia en Drive (cliente → año → mes → "POST #n · Título"), link en MATERIAL;
   link de exportación de Canva en AJUSTE como "PARA SERENA: link Canva".
 - ✅ Jocelyn revisa con checklist y marca "LISTO PARA CAMILA".
+- 🏷️ Títulos de la parrilla: solo el nombre de la idea, SIN "STORIES" ni el formato (Reel, Carrusel, Estático…). El formato va solo en su fila.
 - Stories destacadas: POST # "SD1 · NOMBRE" debe coincidir con el BRIEF.
 - 🗣️ Voz Violet (manual de marca 2027): decimos "tu aliado de crecimiento digital" y "trabajamos como parte de tu equipo". NUNCA "agencia", "socio" ni "no solo te damos likes". Tono elegante, cercano, seguro e inspirador; frases cortas, de tú y en positivo.
 - ✨ Slogan oficial de la agencia: "The Violet way" (reemplaza a "Sembramos ideas, crecemos sin límites").
