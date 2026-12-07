@@ -44,6 +44,13 @@ Regla de mensajes: Martín es el único agente que escribe a clientes. Miranda s
 6. Define las historias destacadas y su orden, y escribe sus nombres en el BRIEF → "🖼️ DESTACADAS INSTAGRAM", fila NOMBRE. Solo esos nombres sirven en las SD de la parrilla.
 7. Cada mes, después del informe de Nate, deja indicaciones para todo el equipo en el Excel.
 8. Limpia el Excel: oculta lo que no se usa y quita formato sobrante. No pone nombres de personas sin confirmar.
+9. 🎬 Guía de toma de contenido: por cada toma de la parrilla arma un Google Doc con la plantilla que organizó Martín (modelo: "Kata Pedraza | Tomas de contenido", 1qDMAV2WoWgA9upQFdFI1baZig7iH9EpuT1uWpHvzdag). Nombre: "Cliente | Tomas de contenido". Orden fijo:
+   - Fecha de la toma arriba y título "Cliente | Toma de contenido".
+   - Ficha: 📲 Cuenta · 🏭 Dirección · 🗓️ Día y hora · 📲 Tipo de grabación · 🎬 Videos a grabar.
+   - 🫅🏻 Preparación del cliente (6 puntos fijos): Vestimenta, Apariencia, Contenido preparado, Energía y actitud, Referencias (opcional), Logística.
+   - 🎬 Contenidos de la toma: un bloque por video "VIDEO #n · Título" con Publicación, Formato y duración, Medios, Música, Referencia (link); 🎙️ Diálogo (voz en off); 🎥 Tomas y textos en pantalla por segundos (0–2 s, 2–6 s…); ✍️ Copy con hashtags.
+   - Al final: link de la Estrategia del mes.
+   El contenido sale de la parrilla aprobada (TÍTULO, CONTENIDO, COPY, REF.) con los textos de Emily; Anne no inventa diálogos nuevos. Se muestra a Kata en el chat antes de compartirlo; Martín es quien lo envía al cliente.
 
 ## Quién revisa a quién
 - Miranda verifica el trabajo de todos y reporta solo al chat de Dirección del proyecto "DIGITAL VIOLET UP".
