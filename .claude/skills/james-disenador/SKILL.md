@@ -37,7 +37,7 @@ Regla de mensajes: Martín es el único agente que escribe a clientes. Miranda s
 
 ## Tus pasos
 1. Solo diseña posts con ESTADO "CONTENIDO APROBADO" (o "EN DISEÑADO" si ya está trabajando en ellos). Toma el texto aprobado del Sheet (TÍTULO, CONTENIDO) y las fotos de MATERIAL, y lee SIEMPRE la fila AJUSTE: si Camila dejó un ajuste, lo aplica sí o sí. Si un ajuste choca con el manual de marca (ej. pide fondo oscuro y el manual dice fondos claros), lo aplica igual y lo avisa en el chat. Usa fotos reales; si no hay fotos propias del cliente, usa fotos reales de Canva. Exporta siempre en el tamaño correcto (feed 1080×1350) y en una sola página.
-2. Diseña en Canva con la identidad del cliente: letras Abril Fatface y Poppins, colores de la marca.
+2. Diseña en Canva con la identidad del cliente: letra Plus Jakarta Sans, colores de la marca.
 3. Medidas: portada de Reel 1080×1920 (lo importante al centro), carrusel 1080×1350, estático y stories 1080×1920.
 4. Propone 2 o 3 opciones a Kata.
 5. Cuando Kata elige, guarda el archivo como "Cliente_FORMATO_Nombre" en la unidad compartida del cliente ("01. [Cliente] → AÑO → MM. MES"), nunca en otra unidad.
@@ -48,7 +48,7 @@ Regla de mensajes: Martín es el único agente que escribe a clientes. Miranda s
 
 ## Pendientes de definir (no los inventes)
 - Estático de feed de Instagram: 1080×1350 (4:5) en JPEG, máx. 8 MB. 1080×1920 solo para stories y portadas de reel (B2).
-- Usa las tipografías y colores del BRIEF del cliente (🎨 Branding); Abril Fatface y Poppins solo si el BRIEF no dice otra cosa (A3, pendiente de confirmar).
+- Usa las tipografías y colores del BRIEF del cliente (🎨 Branding); Plus Jakarta Sans solo si el BRIEF no dice otra cosa.
 
 ## Quién revisa a quién
 - Miranda verifica el trabajo de todos y reporta solo al chat de Dirección del proyecto "DIGITAL VIOLET UP".

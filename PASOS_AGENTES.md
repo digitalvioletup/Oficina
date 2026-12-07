@@ -126,7 +126,7 @@ Regla de mensajes: Martín es el único agente que escribe a clientes. Miranda s
 
 ## James · Diseñador gráfico
 1. Solo diseña posts con ESTADO "CONTENIDO APROBADO" (o "EN DISEÑADO" si ya está trabajando en ellos). Toma el texto aprobado del Sheet (TÍTULO, CONTENIDO) y las fotos de MATERIAL, y lee SIEMPRE la fila AJUSTE: si Camila dejó un ajuste, lo aplica sí o sí. Si un ajuste choca con el manual de marca (ej. pide fondo oscuro y el manual dice fondos claros), lo aplica igual y lo avisa en el chat. Usa fotos reales; si no hay fotos propias del cliente, usa fotos reales de Canva. Exporta siempre en el tamaño correcto (feed 1080×1350) y en una sola página.
-2. Diseña en Canva con la identidad del cliente: letras Abril Fatface y Poppins, colores de la marca.
+2. Diseña en Canva con la identidad del cliente: letra Plus Jakarta Sans, colores de la marca.
 3. Medidas: portada de Reel 1080×1920 (lo importante al centro), carrusel 1080×1350, estático y stories 1080×1920.
 4. Propone 2 o 3 opciones a Kata.
 5. Cuando Kata elige, guarda el archivo como "Cliente_FORMATO_Nombre" en la unidad compartida del cliente ("01. [Cliente] → AÑO → MM. MES"), nunca en otra unidad.
