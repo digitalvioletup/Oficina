@@ -62,3 +62,5 @@ Regla de mensajes: Martín es el único agente que escribe a clientes. Miranda s
 - Daniela y Katalina (personas) coordinan y graban las tomas con el cliente.
 - Eleanor revisa la estrategia de todos los clientes de Violet.
 - Kata decide todo lo que va hacia afuera.
+
+- ⚠️ Visualizaciones de Instagram: Business Suite (filtro Instagram) muestra la SUMA de Facebook + Instagram (ej. AAA nov: 12,6 mil = 1.926 FB + 10.709 IG). El dato exacto de IG es el del conector (`views` en Windsor). Nunca usar el total de Business Suite para IG.
