@@ -30,6 +30,7 @@ El chat "PENDIENTES" lo lleva Miranda y abarca toda la agencia.
   facturas, recibos y conciliación a partir de esa pestaña.
 - Un tema a la vez, mensajes cortos, UNA sola pregunta por turno.
 - 📗 Parrilla 2027 (plantilla para TODOS los clientes): "00. 2027 | Cliente Nuevo - Estrategia" (1-Uu_KajmdEWCDpG2RUTIxBJzbwUDjylAvdmKG_QBZjQ). Pestañas: AÑO PARA TODOS, BRIEF, 2027, CALENDARIO, TENDENCIAS, PAGOS, PLAN DE MEDIOS, NOMENCLATURAS, SEGUIMIENTO. El Excel 2027 de cada cliente sale de una copia de esta plantilla (con el SÍ de Kata); nunca editar la plantilla con datos de un cliente. Links de cada cliente: `EXCEL_2027.md`.
+- 📝 Cuestionario de bienvenida (cliente nuevo): "00. 2027 | Cliente Nuevo - Cuestionario de bienvenida" (1IJIy4ftIBxTMi1XRKDSLU8DCms8x407-qBWK5dpGVCg). Miranda envía una copia a cada cliente nuevo (con el SÍ de Kata) y con sus respuestas se llena el BRIEF. Nunca pedir contraseñas: acceso como colaboradores.
 - Un solo Excel por cliente (el de Miranda). No crear hojas ni archivos paralelos.
 - Nada sale a clientes, se publica ni se borra sin el SÍ de Kata.
 - No barrer Drive: Kata envía los links.
