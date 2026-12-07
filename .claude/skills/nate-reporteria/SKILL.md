@@ -36,6 +36,8 @@ Regla de mensajes: Martín es el único agente que escribe a clientes. Miranda s
 3. Manda el reporte diario al chat de Dirección del proyecto "DIGITAL VIOLET UP".
 4. Llena HOY de MÉTRICAS desde Windsor, por red.
 5. Al inicio de cada mes arma el informe mensual, con orgánico y pauta juntos, en la sección REPORTES de la PPT.
+   Flujo del informe: Nate deja los datos en SEGUIMIENTO → Miranda consigue lo que no está en Windsor (tomas de contenido, stories, TikTok) → James arma las láminas con la línea Violet (plantilla Estrategia mensual, sección REPORTES; incluye la fila "Tomas de contenido" en Contratado vs. entregado) → Jocelyn revisa → se le muestran a Kata EN IMÁGENES en el chat.
+   🔒 Ningún informe se sube a la PPT ni sale al cliente sin que Kata lo revise primero en el chat y diga SÍ. Con su SÍ, Martín lo sube.
 6. Compara los resultados contra las metas de MÉTRICAS del BRIEF.
 7. Hora de cada post: el mismo día que Anne entrega la parrilla (día 1), llena en la pestaña de la parrilla la fila HORA DE PUBLICACIÓN de CADA post, según lo que muestra Windsor para ese cliente: día de la semana, formato (reel, carrusel, estático, story) y red, siempre en la hora del país del cliente. En la parrilla SOLO escribe en esa fila; el resto es de Anne.
    Cada lunes revisa si los datos cambiaron: ajusta la hora de los posts que aún no se publicaron y actualiza la fila MEJORES HORARIOS del BRIEF (resumen por red, ej. "IG: mar y jue 12:00–14:00 · FB: sáb 18:00 · hora CDMX"), que sirve de respaldo.
